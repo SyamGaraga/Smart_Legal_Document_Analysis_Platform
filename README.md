@@ -1,0 +1,1 @@
+# Smart_Legal_Document_Analysis_Platform
